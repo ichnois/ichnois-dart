@@ -1,13 +1,13 @@
 import 'package:_sentry_testing/_sentry_testing.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/telemetry/span/transaction/sentry_tracer.dart';
-import 'package:sentry/src/transport/data_category.dart';
-import 'package:sentry/src/transport/http_transport.dart';
-import 'package:sentry/src/transport/rate_limiter.dart';
-import 'package:sentry/src/utils/iterable_utils.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/telemetry/span/transaction/sentry_tracer.dart';
+import 'package:ichnois/src/transport/data_category.dart';
+import 'package:ichnois/src/transport/http_transport.dart';
+import 'package:ichnois/src/transport/rate_limiter.dart';
+import 'package:ichnois/src/utils/iterable_utils.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';

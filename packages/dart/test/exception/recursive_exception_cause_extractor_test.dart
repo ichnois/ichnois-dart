@@ -1,8 +1,8 @@
-import 'package:sentry/src/exception/exception_cause.dart';
-import 'package:sentry/src/exception/exception_cause_extractor.dart';
-import 'package:sentry/src/exception/recursive_exception_cause_extractor.dart';
-import 'package:sentry/src/protocol/mechanism.dart';
-import 'package:sentry/src/exception/throwable_mechanism.dart';
+import 'package:ichnois/src/exception/exception_cause.dart';
+import 'package:ichnois/src/exception/exception_cause_extractor.dart';
+import 'package:ichnois/src/exception/recursive_exception_cause_extractor.dart';
+import 'package:ichnois/src/protocol/mechanism.dart';
+import 'package:ichnois/src/exception/throwable_mechanism.dart';
 import 'package:test/test.dart';
 import '../test_utils.dart';
 

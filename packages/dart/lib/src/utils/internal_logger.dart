@@ -132,6 +132,6 @@ class SentryInternalLogger {
   }
 }
 
-/// Logger for the Sentry Dart SDK.
+/// Logger for the Ichnois Dart SDK.
 @internal
-const internalLogger = SentryInternalLogger('sentry_dart');
+const internalLogger = SentryInternalLogger('ichnois_dart');

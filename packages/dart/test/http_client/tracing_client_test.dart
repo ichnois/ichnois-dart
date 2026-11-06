@@ -1,8 +1,8 @@
 import 'package:http/http.dart';
 import 'package:http/testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/http_client/tracing_client.dart';
-import 'package:sentry/src/telemetry/span/transaction/sentry_tracer.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/http_client/tracing_client.dart';
+import 'package:ichnois/src/telemetry/span/transaction/sentry_tracer.dart';
 import 'package:test/test.dart';
 
 import '../mocks/mock_transport.dart';

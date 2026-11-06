@@ -1,5 +1,5 @@
-import 'package:sentry/src/transport/rate_limit_parser.dart';
-import 'package:sentry/src/transport/data_category.dart';
+import 'package:ichnois/src/transport/rate_limit_parser.dart';
+import 'package:ichnois/src/transport/data_category.dart';
 import 'package:test/test.dart';
 
 void main() {

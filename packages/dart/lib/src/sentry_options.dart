@@ -262,14 +262,14 @@ class SentryOptions {
   /// A list of string prefixes of packages names that do not belong to the app, but rather third-party
   /// packages. Packages considered not to be part of the app will be hidden from stack traces by
   /// default.
-  /// example : `['sentry']` will exclude exception from `package:sentry/sentry.dart`
+  /// example : `['sentry']` will exclude exception from `package:ichnois/sentry.dart`
   List<String> get inAppExcludes => List.unmodifiable(_inAppExcludes);
 
   final List<String> _inAppIncludes = [];
 
   /// A list of string prefixes of packages names that belong to the app. This option takes precedence
   /// over inAppExcludes.
-  /// example: `['sentry']` will include exception from `package:sentry/sentry.dart`
+  /// example: `['sentry']` will include exception from `package:ichnois/sentry.dart`
   List<String> get inAppIncludes => List.unmodifiable(_inAppIncludes);
 
   /// Configures whether stack trace frames are considered in app frames by default.

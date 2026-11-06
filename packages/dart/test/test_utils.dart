@@ -7,10 +7,10 @@ import 'dart:convert';
 
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/platform/platform.dart';
-import 'package:sentry/src/utils/internal_logger.dart';
-import 'package:sentry/src/version.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/platform/platform.dart';
+import 'package:ichnois/src/utils/internal_logger.dart';
+import 'package:ichnois/src/version.dart';
 import 'package:test/test.dart';
 
 const String testDsn = 'https://public:secret@sentry.example.com/1';

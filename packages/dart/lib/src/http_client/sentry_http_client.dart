@@ -14,7 +14,7 @@ import 'tracing_client.dart';
 /// The status codes 400 to 404 and 500 are considered a failed request.
 ///
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 ///
 /// var client = SentryHttpClient(
 ///   failedRequestStatusCodes: [
@@ -42,7 +42,7 @@ import 'tracing_client.dart';
 ///
 /// The `SentryHttpClient` can be used as a standalone client like this:
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 ///
 /// var client = SentryHttpClient();
 /// try {
@@ -57,7 +57,7 @@ import 'tracing_client.dart';
 /// The `SentryHttpClient` can also be used as a wrapper for your own HTTP
 /// [Client](https://pub.dev/documentation/http/latest/http/Client-class.html):
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 /// import 'package:http/http.dart' as http;
 ///
 /// final myClient = http.Client();

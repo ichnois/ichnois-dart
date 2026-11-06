@@ -1,5 +1,5 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/exception/sentry_exception_factory.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/exception/sentry_exception_factory.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';
@@ -329,7 +329,7 @@ class SentryStackTrace implements StackTrace {
   @override
   String toString() {
     return '''
-      #0      getCurrentStackTrace (package:sentry/src/utils/stacktrace_utils.dart:10:49)
+      #0      getCurrentStackTrace (package:ichnois/src/utils/stacktrace_utils.dart:10:49)
 #1      OnErrorIntegration.call.<anonymous closure> (package:sentry_flutter/src/integrations/on_error_integration.dart:82:22)
 #2      MainScaffold.build.<anonymous closure> (package:sentry_flutter_example/main.dart:349:23)
 #3      _InkResponseState.handleTap (package:flutter/src/material/ink_well.dart:1170:21)

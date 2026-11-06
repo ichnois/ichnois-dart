@@ -2,10 +2,10 @@
 
 import 'dart:async';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/enrichment/enricher_event_processor.dart';
-import 'package:sentry/src/enrichment/enricher_integration.dart';
-import 'package:sentry/src/platform/platform_context_provider.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/enrichment/enricher_event_processor.dart';
+import 'package:ichnois/src/enrichment/enricher_integration.dart';
+import 'package:ichnois/src/platform/platform_context_provider.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

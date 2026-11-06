@@ -1,6 +1,6 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/envelope/sentry_envelope_header.dart';
-import 'package:sentry/src/client_reports/client_report.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/envelope/sentry_envelope_header.dart';
+import 'package:ichnois/src/client_reports/client_report.dart';
 
 class MockEnvelope implements SentryEnvelope {
   ClientReport? clientReport;

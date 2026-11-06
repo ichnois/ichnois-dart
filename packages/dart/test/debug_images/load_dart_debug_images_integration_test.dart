@@ -3,10 +3,10 @@ library;
 
 import 'dart:async';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/debug_images/load_dart_debug_images_integration.dart';
-import 'package:sentry/src/platform/mock_platform.dart';
-import 'package:sentry/src/stack_trace/sentry_stack_trace_factory.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/debug_images/load_dart_debug_images_integration.dart';
+import 'package:ichnois/src/platform/mock_platform.dart';
+import 'package:ichnois/src/stack_trace/sentry_stack_trace_factory.dart';
 import 'package:test/test.dart';
 
 import '../mocks/mock_runtime_checker.dart';

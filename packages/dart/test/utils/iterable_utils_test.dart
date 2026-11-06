@@ -1,4 +1,4 @@
-import 'package:sentry/src/utils/iterable_utils.dart';
+import 'package:ichnois/src/utils/iterable_utils.dart';
 import 'package:test/test.dart';
 
 void main() {

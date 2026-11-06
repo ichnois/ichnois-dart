@@ -1,8 +1,8 @@
-import 'package:sentry/src/client_reports/client_report_recorder.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/client_reports/client_report.dart';
-import 'package:sentry/src/client_reports/discarded_event.dart';
-import 'package:sentry/src/transport/data_category.dart';
+import 'package:ichnois/src/client_reports/client_report_recorder.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/client_reports/client_report.dart';
+import 'package:ichnois/src/client_reports/discarded_event.dart';
+import 'package:ichnois/src/transport/data_category.dart';
 
 class MockClientReportRecorder implements ClientReportRecorder {
   List<DiscardedEvent> discardedEvents = [];

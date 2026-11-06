@@ -58,8 +58,9 @@ Map<String, String> _buildHeaders(bool isWeb, String sdkIdentifier) {
 
 class _CredentialBuilder {
   final String _authHeader;
+  final String _ichnoisAuthHeader;
 
-  _CredentialBuilder._(String authHeader) : _authHeader = authHeader;
+  _CredentialBuilder._(this._authHeader, this._ichnoisAuthHeader);
 
   factory _CredentialBuilder(Dsn dsn, String sdkIdentifier) {
     final authHeader = _buildAuthHeader(
@@ -67,8 +68,13 @@ class _CredentialBuilder {
       secretKey: dsn.secretKey,
       sdkIdentifier: sdkIdentifier,
     );
+    final ichnoisAuthHeader = _buildIchnoisAuthHeader(
+      publicKey: dsn.publicKey,
+      secretKey: dsn.secretKey,
+      sdkIdentifier: sdkIdentifier,
+    );
 
-    return _CredentialBuilder._(authHeader);
+    return _CredentialBuilder._(authHeader, ichnoisAuthHeader);
   }
 
   static String _buildAuthHeader({
@@ -87,7 +93,26 @@ class _CredentialBuilder {
     return header;
   }
 
+  static String _buildIchnoisAuthHeader({
+    required String publicKey,
+    String? secretKey,
+    required String sdkIdentifier,
+  }) {
+    var header =
+        'Ichnois ichnois_version=7, ichnois_client=$sdkIdentifier, '
+        'ichnois_key=$publicKey';
+
+    if (secretKey != null) {
+      header += ', ichnois_secret=$secretKey';
+    }
+
+    return header;
+  }
+
   Map<String, String> configure(Map<String, String> headers) {
-    return headers..addAll(<String, String>{'X-Sentry-Auth': _authHeader});
+    return headers..addAll(<String, String>{
+      'X-Sentry-Auth': _authHeader,
+      'X-Ichnois-Auth': _ichnoisAuthHeader,
+    });
   }
 }

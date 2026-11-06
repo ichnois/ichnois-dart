@@ -3,16 +3,16 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/enrichment/io_enricher_event_processor.dart';
-import 'package:sentry/src/platform/io_platform_context_provider.dart';
-import 'package:sentry/src/platform/mock_platform.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/enrichment/io_enricher_event_processor.dart';
+import 'package:ichnois/src/platform/io_platform_context_provider.dart';
+import 'package:ichnois/src/platform/mock_platform.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';
 import '../test_utils.dart';
 
-import 'package:sentry/src/utils/_io_get_sentry_operating_system.dart';
+import 'package:ichnois/src/utils/_io_get_sentry_operating_system.dart';
 
 void main() {
   late Fixture fixture;

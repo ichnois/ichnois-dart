@@ -46,13 +46,16 @@ class Dsn {
         ? ':${uriCopy.port}'
         : '';
 
-    final pathLength = uriCopy.pathSegments.length;
+    final pathSegments = uriCopy.pathSegments;
 
     String apiPath;
-    if (pathLength > 1) {
-      // some paths would present before the projectID in the uri
-      apiPath = (uriCopy.pathSegments.sublist(0, pathLength - 1) + ['api'])
-          .join('/');
+    if (pathSegments.length > 1) {
+      final prefixSegments = pathSegments.sublist(0, pathSegments.length - 1);
+      if (prefixSegments.last == 'api') {
+        apiPath = prefixSegments.join('/');
+      } else {
+        apiPath = (prefixSegments + ['api']).join('/');
+      }
     } else {
       apiPath = 'api';
     }

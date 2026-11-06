@@ -2,11 +2,11 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-import 'package:sentry/src/protocol/sentry_attribute.dart';
-import 'package:sentry/src/protocol/sentry_device.dart';
+import 'package:ichnois/src/protocol/sentry_attribute.dart';
+import 'package:ichnois/src/protocol/sentry_device.dart';
 import 'package:test/test.dart';
 
-import 'package:sentry/src/utils.dart';
+import 'package:ichnois/src/utils.dart';
 
 void main() {
   group('formatDateAsIso8601WithSecondPrecision', () {

@@ -1,4 +1,4 @@
-import 'package:sentry/src/telemetry/log/sentry_template_string.dart';
+import 'package:ichnois/src/telemetry/log/sentry_template_string.dart';
 import 'package:test/test.dart';
 
 void main() {

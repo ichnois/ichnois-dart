@@ -1,10 +1,10 @@
 @TestOn('browser')
 library;
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/enrichment/web_enricher_event_processor.dart';
-import 'package:sentry/src/platform/mock_platform.dart';
-import 'package:sentry/src/platform/web_platform_context_provider.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/enrichment/web_enricher_event_processor.dart';
+import 'package:ichnois/src/platform/mock_platform.dart';
+import 'package:ichnois/src/platform/web_platform_context_provider.dart';
 import 'package:test/test.dart';
 import 'package:web/web.dart' as web;
 

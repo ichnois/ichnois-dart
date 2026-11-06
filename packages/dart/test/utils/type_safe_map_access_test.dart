@@ -1,4 +1,4 @@
-import 'package:sentry/src/utils/type_safe_map_access.dart';
+import 'package:ichnois/src/utils/type_safe_map_access.dart';
 import 'package:test/test.dart';
 
 void main() {

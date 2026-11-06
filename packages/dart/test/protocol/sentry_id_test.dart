@@ -1,4 +1,4 @@
-import 'package:sentry/src/protocol/sentry_id.dart';
+import 'package:ichnois/src/protocol/sentry_id.dart';
 import 'package:test/test.dart';
 
 void main() {

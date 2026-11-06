@@ -1,6 +1,6 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/telemetry/metric/metric_capture_pipeline.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/telemetry/metric/metric_capture_pipeline.dart';
 import 'package:test/test.dart';
 
 import '../../mocks/mock_client_report_recorder.dart';

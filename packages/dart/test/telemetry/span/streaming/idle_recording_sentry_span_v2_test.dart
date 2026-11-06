@@ -1,7 +1,7 @@
 // ignore_for_file: invalid_use_of_internal_member
 
 import 'package:fake_async/fake_async.dart';
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/test.dart';
 
 import '../../../mocks/mock_sentry_client.dart';

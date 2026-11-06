@@ -4,8 +4,8 @@ library;
 import 'dart:async';
 
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/zone/sentry_run_zoned_guarded.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/zone/sentry_run_zoned_guarded.dart';
 import 'package:test/test.dart';
 
 import '../mocks/mock_sentry_client.dart';

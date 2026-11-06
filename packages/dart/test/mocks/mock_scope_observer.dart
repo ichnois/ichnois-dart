@@ -1,4 +1,4 @@
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 
 class MockScopeObserver extends ScopeObserver {
   List<Breadcrumb> addedBreadcrumbs = [];

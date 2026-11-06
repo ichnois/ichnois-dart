@@ -1,5 +1,5 @@
 import 'dart:async';
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 
 import 'no_such_method_provider.dart';
 

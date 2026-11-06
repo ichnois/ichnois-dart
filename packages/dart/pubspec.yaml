@@ -1,12 +1,12 @@
-name: sentry
-version: 10.3.0
+name: ichnois
+version: 1.0.0
 description: >
-  A crash reporting library for Dart that sends crash reports to Sentry.io.
-  This library supports Dart VM and Web. For Flutter consider sentry_flutter instead.
-homepage: https://docs.sentry.io/platforms/dart/
-repository: https://github.com/getsentry/sentry-dart
-issue_tracker: https://github.com/getsentry/sentry-dart/issues
-documentation: https://docs.sentry.io/platforms/dart/
+  Official Dart SDK for Ichnois (https://ichnois-h2jw.onrender.com).
+  Real-time error tracking and telemetry monitoring for Dart and Flutter applications.
+homepage: https://ichnois-h2jw.onrender.com
+repository: https://github.com/ichnois/ichnois-dart
+issue_tracker: https://github.com/ichnois/ichnois-dart/issues
+documentation: https://ichnois-h2jw.onrender.com
 
 environment:
   sdk: '>=3.12.0 <4.0.0'

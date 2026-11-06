@@ -6,9 +6,9 @@ import 'package:_sentry_testing/_sentry_testing.dart';
 import 'package:http/http.dart';
 import 'package:http/testing.dart';
 import 'package:mockito/mockito.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/http_client/breadcrumb_client.dart';
-import 'package:sentry/src/http_client/network_details_capture.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/http_client/breadcrumb_client.dart';
+import 'package:ichnois/src/http_client/network_details_capture.dart';
 import 'package:test/test.dart';
 
 final requestUri = Uri.parse('https://example.com/path?foo=bar#baz');

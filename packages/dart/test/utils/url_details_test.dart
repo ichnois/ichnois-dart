@@ -1,5 +1,5 @@
 import 'package:mockito/mockito.dart';
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/test.dart';
 
 void main() {

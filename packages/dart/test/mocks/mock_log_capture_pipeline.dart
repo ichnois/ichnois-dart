@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/telemetry/log/log_capture_pipeline.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/telemetry/log/log_capture_pipeline.dart';
 
 import 'mock_sentry_client.dart';
 

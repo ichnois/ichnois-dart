@@ -1,11 +1,11 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/client_report.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/client_reports/discarded_event.dart';
-import 'package:sentry/src/envelope/sentry_item_type.dart';
-import 'package:sentry/src/transport/client_report_transport.dart';
-import 'package:sentry/src/transport/data_category.dart';
-import 'package:sentry/src/transport/rate_limiter.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/client_report.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/client_reports/discarded_event.dart';
+import 'package:ichnois/src/envelope/sentry_item_type.dart';
+import 'package:ichnois/src/transport/client_report_transport.dart';
+import 'package:ichnois/src/transport/data_category.dart';
+import 'package:ichnois/src/transport/rate_limiter.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';

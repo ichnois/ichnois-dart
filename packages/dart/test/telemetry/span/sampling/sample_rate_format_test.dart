@@ -1,4 +1,4 @@
-import 'package:sentry/src/telemetry/span/sampling/sample_rate_format.dart';
+import 'package:ichnois/src/telemetry/span/sampling/sample_rate_format.dart';
 import 'package:test/test.dart';
 import 'package:intl/intl.dart';
 

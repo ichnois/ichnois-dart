@@ -1,198 +1,134 @@
-<p align="center">
-  <a href="https://sentry.io" target="_blank" align="center">
-    <picture>
-      <source srcset="https://sentry-brand.storage.googleapis.com/sentry-logo-white.png" media="(prefers-color-scheme: dark)" />
-      <source srcset="https://sentry-brand.storage.googleapis.com/sentry-wordmark-dark-280x84.png" media="(prefers-color-scheme: light), (prefers-color-scheme: no-preference)" />
-      <img src="https://sentry-brand.storage.googleapis.com/sentry-wordmark-dark-280x84.png" alt="Sentry" width="280">
-    </picture>
-  </a>
-  <br />
-</p>
+# Ichnois SDK for Dart
 
-Sentry SDK for Dart
-===========
+[![pub package](https://img.shields.io/pub/v/ichnois.svg)](https://pub.dev/packages/ichnois)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-| package | build | pub | likes | popularity | pub points |
-| ------- | ------- | ------- | ------- | ------- | ------- |
-| sentry | [![build](https://github.com/getsentry/sentry-dart/workflows/sentry-dart/badge.svg?branch=main)](https://github.com/getsentry/sentry-dart/actions?query=workflow%3Asentry-dart) | [![pub package](https://img.shields.io/pub/v/sentry.svg)](https://pub.dev/packages/sentry) | [![likes](https://img.shields.io/pub/likes/sentry)](https://pub.dev/packages/sentry/score) | [![popularity](https://img.shields.io/pub/popularity/sentry)](https://img.shields.io/pub/sentry) | [![pub points](https://img.shields.io/pub/points/sentry)](https://pub.dev/packages/sentry/score)
+Official Dart SDK for **[Ichnois](https://ichnois-h2jw.onrender.com)**. Real-time error monitoring, breadcrumb tracing, and telemetry aggregation for pure Dart applications, CLI utilities, servers, and backend workers.
 
-Pure Dart SDK used by any Dart application like AngularDart, CLI and Server.
+---
 
-#### Flutter
+## Features
 
-For Flutter applications there's [`sentry_flutter`](https://pub.dev/packages/sentry_flutter) which builds on top of this package.
-That will give you native crash support (for Android and iOS), [release health](https://docs.sentry.io/product/releases/health/), offline caching and more.
+- **Automated Exception Capture**: Intercept unhandled exceptions across isolates and asynchronous zones.
+- **Seamless Ichnois Ingestion**: Native compatibility with `https://ichnois-h2jw.onrender.com` without duplicate `/api/api` path bugs.
+- **Dual Authentication**: Emits `X-Ichnois-Auth` and `X-Sentry-Auth` on all outgoing envelopes.
+- **Environment & Define Awareness**: Automatic discovery of `ICHNOIS_DSN`, `ICHNOIS_ENVIRONMENT`, `ICHNOIS_RELEASE`, and `ICHNOIS_DIST` (with backward-compatible `SENTRY_*` fallback).
+- **Pure Ichnois API**: First-class `Ichnois`, `IchnoisOptions`, `IchnoisBreadcrumb`, and `IchnoisId` classes with 100% interoperability with existing Sentry ecosystem patterns.
 
-#### Usage
+---
 
-- Sign up for a Sentry.io account and get a DSN at https://sentry.io.
+## Installation
 
-- Follow the installing instructions on [pub.dev](https://pub.dev/packages/sentry/install).
+Add `ichnois` to your `pubspec.yaml`:
 
-- Initialize the Sentry SDK using the DSN issued by Sentry.io:
-
-```dart
-import 'package:sentry/sentry.dart';
-
-Future<void> main() async {
-  await Sentry.init(
-    (options) {
-      options.dsn = 'https://example@sentry.io/example';
-    },
-    appRunner: initApp, // Init your App.
-  );
-}
-
-void initApp() {
-  // your app code
-}
+```yaml
+dependencies:
+  ichnois: ^1.0.0
 ```
 
-Or, if you want to run your app in your own error zone [runZonedGuarded]:  
+Or run:
+
+```bash
+dart pub add ichnois
+```
+
+---
+
+## Quickstart
+
+### 1. Initialization
+
+Initialize the SDK as early as possible in your Dart entrypoint (e.g. `bin/main.dart` or `lib/main.dart`):
 
 ```dart
-import 'dart:async';
-
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/ichnois.dart';
 
 Future<void> main() async {
-  runZonedGuarded(() async {
-    await Sentry.init(
-      (options) {
-        options.dsn = 'https://example@sentry.io/example';
-      },
-    );
-
-    // Init your App.
-    initApp();
-  }, (exception, stackTrace) async {
-    await Sentry.captureException(exception, stackTrace: stackTrace);
+  await Ichnois.init((options) {
+    // Set your Ichnois project DSN
+    options.dsn = 'https://YOUR_KEY@ichnois-h2jw.onrender.com/api/YOUR_PROJECT_ID';
+    
+    // Optional configuration
+    options.environment = 'production';
+    options.release = 'my-app@1.0.0';
+    options.tracesSampleRate = 1.0;
   });
-}
 
-void initApp() {
-  // your app code
+  // Your application code
+  runMyApplication();
 }
 ```
 
-##### Breadcrumbs for HTTP Requests
+### 2. Capturing Exceptions
 
-The `SentryHttpClient` can be used as a standalone client like this:
 ```dart
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/ichnois.dart';
 
-var client = SentryHttpClient();
 try {
- var uriResponse = await client.post('https://example.com/whatsit/create',
-     body: {'name': 'doodle', 'color': 'blue'});
- print(await client.get(uriResponse.bodyFields['uri']));
-} finally {
- client.close();
+  riskyOperation();
+} catch (exception, stackTrace) {
+  final eventId = await Ichnois.captureException(
+    exception,
+    stackTrace: stackTrace,
+  );
+  print('Reported to Ichnois with event ID: $eventId');
 }
 ```
 
-The `SentryHttpClient` can also be used as a wrapper for your own
-HTTP [Client](https://pub.dev/documentation/http/latest/http/Client-class.html):
+### 3. Capturing Messages and Breadcrumbs
+
 ```dart
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/ichnois.dart';
+
+// Record informative breadcrumbs
+Ichnois.addBreadcrumb(
+  IchnoisBreadcrumb(
+    message: 'User authenticated successfully',
+    category: 'auth',
+    level: IchnoisLevel.info,
+  ),
+);
+
+// Capture standalone events
+await Ichnois.captureMessage(
+  'Payment gateway latency spiked above 2000ms',
+  level: IchnoisLevel.warning,
+);
+```
+
+### 4. HTTP Client Tracing
+
+Wrap your `http.Client` with `IchnoisHttpClient` to automatically generate breadcrumbs and trace headers:
+
+```dart
 import 'package:http/http.dart' as http;
+import 'package:ichnois/ichnois.dart';
 
-final myClient = http.Client();
+final client = IchnoisHttpClient(client: http.Client());
 
-var client = SentryHttpClient(client: myClient);
-try {
-var uriResponse = await client.post('https://example.com/whatsit/create',
-     body: {'name': 'doodle', 'color': 'blue'});
- print(await client.get(uriResponse.bodyFields['uri']));
-} finally {
- client.close();
-}
+final response = await client.get(Uri.parse('https://api.example.com/data'));
 ```
 
-##### Reporting Bad HTTP Requests as Errors
+---
 
-The `SentryHttpClient` can also catch exceptions that may occur during requests
-such as [`SocketException`](https://api.dart.dev/stable/2.13.4/dart-io/SocketException-class.html)s.
-This is currently an opt-in feature. The following example shows how to enable it.
+## Environment Variables & Dart Defines
 
-```dart
-import 'package:sentry/sentry.dart';
+The SDK automatically inspects the environment at runtime:
 
-var client = SentryHttpClient();
-try {
-var uriResponse = await client.post('https://example.com/whatsit/create',
-     body: {'name': 'doodle', 'color': 'blue'});
- print(await client.get(uriResponse.bodyFields['uri']));
-} finally {
- client.close();
-}
+| Variable | Description |
+| :--- | :--- |
+| `ICHNOIS_DSN` | The Data Source Name for your project (e.g. `https://key@ichnois-h2jw.onrender.com/api/proj`) |
+| `ICHNOIS_ENVIRONMENT` | Target environment (`production`, `staging`, `development`) |
+| `ICHNOIS_RELEASE` | Application release tag (e.g. `my-app@1.0.0`) |
+| `ICHNOIS_DIST` | Distribution identifier |
+
+You can also pass Dart defines during build/run:
+```bash
+dart run --define=ICHNOIS_DSN=https://key@ichnois-h2jw.onrender.com/api/proj bin/main.dart
 ```
 
-Furthermore you can track HTTP requests which are considered bad by you.
-The following example shows how to do it. It captures exceptions for 
-each request with a status code range from 400 to 404 and also for 500.
+---
 
-```dart
-import 'package:sentry/sentry.dart';
+## License
 
-var client = SentryHttpClient(
-  failedRequestStatusCodes: [
-    SentryStatusCode.range(400, 404),
-    SentryStatusCode(500),
-  ],
-);
-
-try {
-var uriResponse = await client.post('https://example.com/whatsit/create',
-     body: {'name': 'doodle', 'color': 'blue'});
- print(await client.get(uriResponse.bodyFields['uri']));
-} finally {
- client.close();
-}
-```
-
-##### Performance Monitoring for HTTP Requests
-
-The `SentryHttpClient` starts a span out of the active span bound to the scope for each HTTP Request. This is currently an opt-in feature. The following example shows how to enable it.
-
-```dart
-import 'package:sentry/sentry.dart';
-
-final transaction = Sentry.startTransaction(
-  'webrequest',
-  'request',
-  bindToScope: true,
-);
-
-var client = SentryHttpClient();
-try {
-var uriResponse = await client.post('https://example.com/whatsit/create',
-     body: {'name': 'doodle', 'color': 'blue'});
- print(await client.get(uriResponse.bodyFields['uri']));
-} finally {
- client.close();
-}
-
-await transaction.finish(status: SpanStatus.ok());
-```
-
-Read more about [Automatic Instrumentation](https://docs.sentry.io/platforms/dart/performance/instrumentation/automatic-instrumentation/).
-
-##### Tips for catching errors
-
-- Use a `try/catch` block.
-- Use a `catchError` block for `Futures`, examples on [dart.dev](https://dart.dev/guides/libraries/futures-error-handling).
-- The SDK already runs your `callback` on an error handler, e.g. using [runZonedGuarded](https://api.flutter.dev/flutter/dart-async/runZonedGuarded.html), events caught by the `runZonedGuarded` are captured automatically.
-- [Current Isolate errors](https://api.flutter.dev/flutter/dart-isolate/Isolate/addErrorListener.html) which is the equivalent of a main or UI thread, are captured automatically (Only for non-Web Apps).
-- For your own `Isolates`, add an [Error Listener](https://api.flutter.dev/flutter/dart-isolate/Isolate/addErrorListener.html) by calling `isolate.addSentryErrorListener()`.
-
-#### Resources
-
-#### Resources
-
-* [![Flutter docs](https://img.shields.io/badge/documentation-sentry.io-green.svg?label=flutter%20docs)](https://docs.sentry.io/platforms/flutter/)
-* [![Dart docs](https://img.shields.io/badge/documentation-sentry.io-green.svg?label=dart%20docs)](https://docs.sentry.io/platforms/dart/)
-* [![Discussions](https://img.shields.io/github/discussions/getsentry/sentry-dart.svg)](https://github.com/getsentry/sentry-dart/discussions)
-* [![Discord Chat](https://img.shields.io/discord/621778831602221064?logo=discord&logoColor=ffffff&color=7389D8)](https://discord.gg/gB6ja9uZuN)
-* [![Stack Overflow](https://img.shields.io/badge/stack%20overflow-sentry-green.svg)](https://stackoverflow.com/questions/tagged/sentry)
-* [![Twitter Follow](https://img.shields.io/twitter/follow/getsentry?label=getsentry&style=social)](https://twitter.com/intent/follow?screen_name=getsentry)
+Licensed under the MIT License.

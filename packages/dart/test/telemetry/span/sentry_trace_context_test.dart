@@ -1,5 +1,5 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/telemetry/span/propagation/propagation_context.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/telemetry/span/propagation/propagation_context.dart';
 import 'package:test/test.dart';
 
 import '../../mocks.dart';

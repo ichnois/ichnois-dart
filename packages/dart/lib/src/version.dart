@@ -8,13 +8,13 @@
 /// This library contains Sentry.io SDK constants used by this package.
 library;
 
-/// The SDK version reported to Sentry.io in the submitted events.
-const String sdkVersion = '10.3.0';
+/// The SDK version reported to Ichnois in the submitted events.
+const String sdkVersion = '1.0.0';
 
 String sdkName(bool isWeb) => isWeb ? _browserSdkName : _ioSdkName;
 
-/// The default SDK name reported to Sentry.io in the submitted events.
-const String _ioSdkName = 'sentry.dart';
+/// The default SDK name reported to Ichnois in the submitted events.
+const String _ioSdkName = 'ichnois.dart';
 
 /// The SDK name for web projects reported to Sentry.io in the submitted events.
 const String _browserSdkName = '$_ioSdkName.browser';

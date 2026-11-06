@@ -3,10 +3,10 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/exception/io_exception_event_processor.dart';
-import 'package:sentry/src/exception/sentry_exception_factory.dart';
-import 'package:sentry/src/utils/iterable_utils.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/exception/io_exception_event_processor.dart';
+import 'package:ichnois/src/exception/sentry_exception_factory.dart';
+import 'package:ichnois/src/utils/iterable_utils.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

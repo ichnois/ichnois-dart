@@ -7,7 +7,7 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/src/version.dart';
+import 'package:ichnois/src/version.dart';
 import 'package:test/test.dart';
 import 'package:yaml/yaml.dart' as yaml;
 

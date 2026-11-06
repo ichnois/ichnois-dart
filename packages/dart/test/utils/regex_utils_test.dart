@@ -1,4 +1,4 @@
-import 'package:sentry/src/utils/regex_utils.dart';
+import 'package:ichnois/src/utils/regex_utils.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -3,9 +3,9 @@
 // found in the LICENSE file.
 
 import 'package:collection/collection.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/platform/mock_platform.dart';
-import 'package:sentry/src/version.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/platform/mock_platform.dart';
+import 'package:ichnois/src/version.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';

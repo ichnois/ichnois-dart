@@ -1,8 +1,8 @@
 @TestOn('browser')
 library;
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/platform/web_platform_context_provider.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/platform/web_platform_context_provider.dart';
 import 'package:test/test.dart';
 import 'package:web/web.dart' as web;
 

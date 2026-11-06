@@ -3,7 +3,7 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/src/enrichment/io_platform_memory.dart';
+import 'package:ichnois/src/enrichment/io_platform_memory.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

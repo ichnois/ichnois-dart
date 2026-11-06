@@ -2,8 +2,8 @@
 library;
 
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/isolate/sentry_isolate.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/isolate/sentry_isolate.dart';
 import 'package:test/test.dart';
 
 import '../mocks/mock_sentry_client.dart';

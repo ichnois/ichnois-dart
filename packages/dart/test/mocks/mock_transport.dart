@@ -1,6 +1,6 @@
 import 'dart:convert';
 
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/expect.dart';
 
 class MockTransport implements Transport {

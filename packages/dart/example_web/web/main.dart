@@ -1,8 +1,8 @@
 import 'dart:async';
 import 'package:web/web.dart';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/version.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/version.dart';
 
 import 'event.dart';
 

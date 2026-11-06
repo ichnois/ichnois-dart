@@ -4,7 +4,7 @@
 
 import 'dart:async';
 
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 
 import 'event_example.dart';
 

@@ -1,7 +1,7 @@
 import 'package:mockito/mockito.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/exception/dart_exception_type_identifier.dart';
-import 'package:sentry/src/exception/sentry_exception_factory.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/exception/dart_exception_type_identifier.dart';
+import 'package:ichnois/src/exception/sentry_exception_factory.dart';
 import 'package:test/test.dart';
 
 import '../mocks.mocks.dart';

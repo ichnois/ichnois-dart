@@ -1,5 +1,5 @@
 import 'package:collection/collection.dart';
-import 'package:sentry/src/protocol/access_aware_map.dart';
+import 'package:ichnois/src/protocol/access_aware_map.dart';
 import 'package:test/test.dart';
 
 void main() {

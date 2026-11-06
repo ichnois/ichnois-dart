@@ -1,6 +1,6 @@
 // This tests that the base functionality of the hooks function correctly.
 
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/test.dart';
 
 import 'test_utils.dart';

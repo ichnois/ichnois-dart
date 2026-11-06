@@ -4,7 +4,7 @@ library;
 import 'dart:isolate';
 
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/src/isolate/sentry_isolate_extension.dart';
+import 'package:ichnois/src/isolate/sentry_isolate_extension.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

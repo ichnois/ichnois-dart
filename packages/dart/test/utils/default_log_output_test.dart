@@ -3,8 +3,8 @@ library;
 
 import 'dart:async';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/utils/_io_default_log_output.dart' as io_log;
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/utils/_io_default_log_output.dart' as io_log;
 import 'package:test/test.dart';
 
 void main() {

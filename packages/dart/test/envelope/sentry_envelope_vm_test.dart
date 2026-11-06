@@ -4,9 +4,9 @@ library;
 import 'dart:convert';
 import 'dart:io';
 
-import 'package:sentry/sentry_io.dart';
-import 'package:sentry/src/envelope/sentry_envelope_header.dart';
-import 'package:sentry/src/envelope/sentry_envelope_item_header.dart';
+import 'package:ichnois/sentry_io.dart';
+import 'package:ichnois/src/envelope/sentry_envelope_header.dart';
+import 'package:ichnois/src/envelope/sentry_envelope_item_header.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';

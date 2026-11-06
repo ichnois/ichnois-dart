@@ -2,11 +2,11 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/envelope/sentry_envelope_header.dart';
-import 'package:sentry/src/envelope/sentry_envelope_item_header.dart';
-import 'package:sentry/src/envelope/sentry_item_type.dart';
-import 'package:sentry/src/telemetry/span/transaction/sentry_tracer.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/envelope/sentry_envelope_header.dart';
+import 'package:ichnois/src/envelope/sentry_envelope_item_header.dart';
+import 'package:ichnois/src/envelope/sentry_item_type.dart';
+import 'package:ichnois/src/telemetry/span/transaction/sentry_tracer.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';

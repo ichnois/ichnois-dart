@@ -3,20 +3,20 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/client_reports/noop_client_report_recorder.dart';
-import 'package:sentry/src/exception/exception_group_event_processor.dart';
-import 'package:sentry/src/platform/mock_platform.dart';
-import 'package:sentry/src/envelope/sentry_item_type.dart';
-import 'package:sentry/src/stack_trace/sentry_stack_trace_factory.dart';
-import 'package:sentry/src/telemetry/span/transaction/sentry_tracer.dart';
-import 'package:sentry/src/transport/client_report_transport.dart';
-import 'package:sentry/src/transport/data_category.dart';
-import 'package:sentry/src/transport/noop_transport.dart';
-import 'package:sentry/src/spotlight/spotlight_http_transport.dart';
-import 'package:sentry/src/telemetry/span/streaming/span_capture_pipeline.dart';
-import 'package:sentry/src/utils/iterable_utils.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/client_reports/noop_client_report_recorder.dart';
+import 'package:ichnois/src/exception/exception_group_event_processor.dart';
+import 'package:ichnois/src/platform/mock_platform.dart';
+import 'package:ichnois/src/envelope/sentry_item_type.dart';
+import 'package:ichnois/src/stack_trace/sentry_stack_trace_factory.dart';
+import 'package:ichnois/src/telemetry/span/transaction/sentry_tracer.dart';
+import 'package:ichnois/src/transport/client_report_transport.dart';
+import 'package:ichnois/src/transport/data_category.dart';
+import 'package:ichnois/src/transport/noop_transport.dart';
+import 'package:ichnois/src/spotlight/spotlight_http_transport.dart';
+import 'package:ichnois/src/telemetry/span/streaming/span_capture_pipeline.dart';
+import 'package:ichnois/src/utils/iterable_utils.dart';
 import 'package:test/test.dart';
 import 'package:mockito/mockito.dart';
 import 'package:http/http.dart' as http;
@@ -411,10 +411,10 @@ void main() {
 
       final cause = Object();
       final stackTrace = '''
-#0      init (package:sentry/sentry.dart:46:9)
+#0      init (package:ichnois/sentry.dart:46:9)
 #1      bar (file:///pathto/test.dart:46:9)
 <asynchronous suspension>
-#2      capture (package:sentry/sentry.dart:46:9)
+#2      capture (package:ichnois/sentry.dart:46:9)
       ''';
       exception = ExceptionWithCause(cause, stackTrace);
 
@@ -546,7 +546,7 @@ void main() {
 #0      baz (file:///pathto/test.dart:50:3)
 <asynchronous suspension>
 #1      bar (file:///pathto/test.dart:46:9)
-#2      capture (package:sentry/sentry.dart:46:9)
+#2      capture (package:ichnois/sentry.dart:46:9)
       ''';
 
       final client = fixture.getSut();

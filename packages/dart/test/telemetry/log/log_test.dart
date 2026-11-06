@@ -1,5 +1,5 @@
 import 'package:test/test.dart';
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 
 void main() {
   test('$SentryLog to json', () {

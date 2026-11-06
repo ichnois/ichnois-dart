@@ -1,6 +1,6 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/telemetry/metric/default_metrics.dart';
-import 'package:sentry/src/telemetry/metric/metrics_setup_integration.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/telemetry/metric/default_metrics.dart';
+import 'package:ichnois/src/telemetry/metric/metrics_setup_integration.dart';
 import 'package:test/test.dart';
 
 import '../../test_utils.dart';

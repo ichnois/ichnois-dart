@@ -1,4 +1,4 @@
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/test.dart';
 
 import '../../../mocks.dart';

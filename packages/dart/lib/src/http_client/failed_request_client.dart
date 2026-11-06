@@ -26,7 +26,7 @@ import 'sentry_http_client_error.dart';
 /// are considered a failed request.
 ///
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 ///
 /// var client = FailedRequestClient(
 ///   failedRequestStatusCodes: [SentryStatusCode.range(400, 404), SentryStatusCode(500)]
@@ -39,7 +39,7 @@ import 'sentry_http_client_error.dart';
 ///
 /// The `FailedRequestClient` can be used as a standalone client like this:
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 ///
 /// var client = FailedRequestClient();
 /// try {
@@ -54,7 +54,7 @@ import 'sentry_http_client_error.dart';
 /// The `FailedRequestClient` can also be used as a wrapper for your own
 /// HTTP [Client](https://pub.dev/documentation/http/latest/http/Client-class.html):
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 /// import 'package:http/http.dart' as http;
 ///
 /// final myClient = http.Client();

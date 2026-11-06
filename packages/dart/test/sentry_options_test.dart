@@ -1,7 +1,7 @@
 import 'package:http/http.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/noop_client.dart';
-import 'package:sentry/src/version.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/noop_client.dart';
+import 'package:ichnois/src/version.dart';
 import 'package:test/test.dart';
 
 import 'test_utils.dart';

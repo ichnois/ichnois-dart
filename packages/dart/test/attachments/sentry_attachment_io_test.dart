@@ -3,7 +3,7 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/sentry_io.dart';
+import 'package:ichnois/sentry_io.dart';
 import 'package:test/test.dart';
 
 void main() {

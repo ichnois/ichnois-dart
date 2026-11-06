@@ -1,10 +1,10 @@
 import 'dart:async';
 
 import 'package:fake_async/fake_async.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/client_reports/discarded_event.dart';
-import 'package:sentry/src/transport/data_category.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/client_reports/discarded_event.dart';
+import 'package:ichnois/src/transport/data_category.dart';
 import 'package:test/test.dart';
 
 import 'mocks/mock_client_report_recorder.dart';

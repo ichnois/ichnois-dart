@@ -1,5 +1,5 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/envelope/sentry_envelope_header.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/envelope/sentry_envelope_header.dart';
 import 'package:test/test.dart';
 
 import '../mocks.dart';

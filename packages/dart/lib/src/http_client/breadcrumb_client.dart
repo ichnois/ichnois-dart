@@ -18,7 +18,7 @@ import 'network_details_capture.dart';
 ///
 /// The `BreadcrumbClient` can be used as a standalone client like this:
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 ///
 /// var client = BreadcrumbClient();
 /// try {
@@ -33,7 +33,7 @@ import 'network_details_capture.dart';
 /// The `BreadcrumbClient` can also be used as a wrapper for your own
 /// HTTP [Client](https://pub.dev/documentation/http/latest/http/Client-class.html):
 /// ```dart
-/// import 'package:sentry/sentry.dart';
+/// import 'package:ichnois/sentry.dart';
 /// import 'package:http/http.dart' as http;
 ///
 /// final myClient = http.Client();

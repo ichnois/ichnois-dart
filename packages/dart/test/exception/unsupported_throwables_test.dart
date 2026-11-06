@@ -1,4 +1,4 @@
-import 'package:sentry/src/hub.dart';
+import 'package:ichnois/src/hub.dart';
 import 'package:test/expect.dart';
 import 'package:test/scaffolding.dart';
 

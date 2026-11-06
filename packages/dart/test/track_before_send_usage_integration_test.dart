@@ -1,6 +1,6 @@
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/track_before_send_usage_integration.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/track_before_send_usage_integration.dart';
 import 'package:test/test.dart';
 
 import 'test_utils.dart';

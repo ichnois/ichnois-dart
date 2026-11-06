@@ -1,4 +1,4 @@
-import 'package:sentry/src/utils/http_sanitizer.dart';
+import 'package:ichnois/src/utils/http_sanitizer.dart';
 import 'package:test/test.dart';
 
 void main() {

@@ -1,13 +1,13 @@
 import 'dart:convert';
 
 import 'package:_sentry_testing/_sentry_testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/client_report.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/client_reports/discarded_event.dart';
-import 'package:sentry/src/envelope/sentry_item_type.dart';
-import 'package:sentry/src/telemetry/span/transaction/sentry_tracer.dart';
-import 'package:sentry/src/transport/data_category.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/client_report.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/client_reports/discarded_event.dart';
+import 'package:ichnois/src/envelope/sentry_item_type.dart';
+import 'package:ichnois/src/telemetry/span/transaction/sentry_tracer.dart';
+import 'package:ichnois/src/transport/data_category.dart';
 import 'package:test/test.dart';
 
 void main() {

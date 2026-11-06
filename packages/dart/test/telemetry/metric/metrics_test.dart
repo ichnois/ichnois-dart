@@ -1,5 +1,5 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/telemetry/metric/default_metrics.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/telemetry/metric/default_metrics.dart';
 import 'package:test/test.dart';
 
 void main() {

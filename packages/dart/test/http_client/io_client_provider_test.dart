@@ -3,8 +3,8 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/http_client/io_client_provider.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/http_client/io_client_provider.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

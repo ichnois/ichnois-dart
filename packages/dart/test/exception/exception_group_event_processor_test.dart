@@ -1,7 +1,7 @@
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/test.dart';
 
-import 'package:sentry/src/exception/exception_group_event_processor.dart';
+import 'package:ichnois/src/exception/exception_group_event_processor.dart';
 
 import '../test_utils.dart';
 

@@ -1,8 +1,8 @@
 import 'dart:async';
 
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/transport/data_category.dart';
-import 'package:sentry/src/transport/task_queue.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/transport/data_category.dart';
+import 'package:ichnois/src/transport/task_queue.dart';
 import 'package:test/test.dart';
 
 import '../mocks/mock_client_report_recorder.dart';

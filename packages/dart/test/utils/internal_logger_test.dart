@@ -1,7 +1,7 @@
 import 'dart:async';
 
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/utils/internal_logger.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/utils/internal_logger.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

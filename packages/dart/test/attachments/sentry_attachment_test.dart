@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-import 'package:sentry/sentry.dart';
+import 'package:ichnois/sentry.dart';
 import 'package:test/test.dart';
 
 import '../mocks/mock_transport.dart';

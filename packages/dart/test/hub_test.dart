@@ -1,9 +1,9 @@
 import 'package:collection/collection.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/telemetry/span/propagation/propagation_context.dart';
-import 'package:sentry/src/telemetry/span/transaction/sentry_tracer.dart';
-import 'package:sentry/src/transport/data_category.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/telemetry/span/propagation/propagation_context.dart';
+import 'package:ichnois/src/telemetry/span/transaction/sentry_tracer.dart';
+import 'package:ichnois/src/transport/data_category.dart';
 import 'package:test/test.dart';
 
 import 'mocks.dart';

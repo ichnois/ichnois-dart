@@ -1,5 +1,5 @@
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/telemetry/processing/processor.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/telemetry/processing/processor.dart';
 
 class MockTelemetryProcessor implements TelemetryProcessor {
   final List<RecordingSentrySpanV2> addedSpans = [];

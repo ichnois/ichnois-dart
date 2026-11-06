@@ -1,4 +1,4 @@
-import 'package:sentry/src/runtime_checker.dart';
+import 'package:ichnois/src/runtime_checker.dart';
 
 import 'no_such_method_provider.dart';
 

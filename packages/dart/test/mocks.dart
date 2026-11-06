@@ -1,6 +1,6 @@
 import 'package:mockito/annotations.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/transport/rate_limiter.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/transport/rate_limiter.dart';
 
 final fakeDsn = 'https://abc@def.ingest.sentry.io/1234567';
 

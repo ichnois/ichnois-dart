@@ -1,4 +1,4 @@
-import 'package:sentry/src/telemetry/span/propagation/sentry_baggage.dart';
+import 'package:ichnois/src/telemetry/span/propagation/sentry_baggage.dart';
 import 'package:test/test.dart';
 
 void main() {

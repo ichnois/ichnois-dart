@@ -1,4 +1,4 @@
-import 'package:sentry/src/environment/environment_variables.dart';
+import 'package:ichnois/src/environment/environment_variables.dart';
 
 import 'no_such_method_provider.dart';
 

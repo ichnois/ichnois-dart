@@ -3,7 +3,7 @@ library;
 
 import 'dart:io';
 
-import 'package:sentry/src/platform/io_platform_context_provider.dart';
+import 'package:ichnois/src/platform/io_platform_context_provider.dart';
 import 'package:test/test.dart';
 
 import '../test_utils.dart';

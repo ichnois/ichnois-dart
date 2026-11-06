@@ -11,14 +11,25 @@ final EnvironmentVariables envs = IoEnvironmentVariables();
 class IoEnvironmentVariables extends WebEnvironmentVariables {
   @override
   String? get environment =>
-      super.environment ?? Platform.environment[sentryEnvironment];
+      super.environment ??
+      Platform.environment[ichnoisEnvironment] ??
+      Platform.environment[sentryEnvironment];
 
   @override
-  String? get dsn => super.dsn ?? Platform.environment[sentryDsn];
+  String? get dsn =>
+      super.dsn ??
+      Platform.environment[ichnoisDsn] ??
+      Platform.environment[sentryDsn];
 
   @override
-  String? get release => super.release ?? Platform.environment[sentryRelease];
+  String? get release =>
+      super.release ??
+      Platform.environment[ichnoisRelease] ??
+      Platform.environment[sentryRelease];
 
   @override
-  String? get dist => super.dist ?? Platform.environment[sentryDist];
+  String? get dist =>
+      super.dist ??
+      Platform.environment[ichnoisDist] ??
+      Platform.environment[sentryDist];
 }

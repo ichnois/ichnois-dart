@@ -1,5 +1,5 @@
-import 'package:sentry/src/hint.dart';
-import 'package:sentry/src/attachments/sentry_attachment.dart';
+import 'package:ichnois/src/hint.dart';
+import 'package:ichnois/src/attachments/sentry_attachment.dart';
 import 'package:test/test.dart';
 
 void main() {

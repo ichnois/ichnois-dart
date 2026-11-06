@@ -1,8 +1,8 @@
-import 'package:sentry/src/client_reports/discard_reason.dart';
-import 'package:sentry/src/transport/data_category.dart';
+import 'package:ichnois/src/client_reports/discard_reason.dart';
+import 'package:ichnois/src/transport/data_category.dart';
 import 'package:test/test.dart';
 
-import 'package:sentry/src/client_reports/client_report_recorder.dart';
+import 'package:ichnois/src/client_reports/client_report_recorder.dart';
 
 void main() {
   group(ClientReportRecorder, () {

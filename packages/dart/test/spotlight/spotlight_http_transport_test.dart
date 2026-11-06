@@ -1,9 +1,9 @@
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:sentry/sentry.dart';
-import 'package:sentry/src/transport/http_transport.dart';
-import 'package:sentry/src/transport/rate_limiter.dart';
-import 'package:sentry/src/spotlight/spotlight_http_transport.dart';
+import 'package:ichnois/sentry.dart';
+import 'package:ichnois/src/transport/http_transport.dart';
+import 'package:ichnois/src/transport/rate_limiter.dart';
+import 'package:ichnois/src/spotlight/spotlight_http_transport.dart';
 import 'package:test/expect.dart';
 import 'package:test/scaffolding.dart';
 

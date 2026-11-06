@@ -2,9 +2,9 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-import 'package:sentry/src/stack_trace/origin.dart';
-import 'package:sentry/src/platform/mock_platform.dart';
-import 'package:sentry/src/stack_trace/sentry_stack_trace_factory.dart';
+import 'package:ichnois/src/stack_trace/origin.dart';
+import 'package:ichnois/src/platform/mock_platform.dart';
+import 'package:ichnois/src/stack_trace/sentry_stack_trace_factory.dart';
 import 'package:stack_trace/stack_trace.dart';
 import 'package:test/test.dart';
 
