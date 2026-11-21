@@ -32,4 +32,4 @@ dev_dependencies:
   drift_dev: ^2.13.0
   yaml: ^3.1.0 # needed for version match (code and pubspec)
   sqlite3: ^2.1.0
-  archive: ^3.1.2
+  archive: ^4.7.1
